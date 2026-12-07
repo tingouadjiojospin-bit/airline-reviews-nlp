@@ -97,4 +97,4 @@ The DistilBERT comparison takes about 20 minutes on CPU (a few seconds on a GPU,
 
 ## Author
 
-**Jospin Ngouadjio** - [GitHub](https://github.com/tingouadjiojospin-bit)
+**Jospin Ngouadjio** - [GitHub](https://github.com/tingouadjiojospin-bit) · [LinkedIn](https://www.linkedin.com/in/jospin-ngouadjio-06255618a)
